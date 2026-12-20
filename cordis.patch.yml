@@ -1,0 +1,19 @@
+# 鲸工（Host 侧）。默认路径都是中性的用户目录，换机器时改这一段即可。
+- insert:
+    - id: plugintools
+      name: 'dsh-plugin-tools'
+      config:
+        displayName: ''
+        author: ''
+        ownDirs:
+          - '~/.dsh/plugins'
+        showExperiments: true
+        dshCli: ''
+        discoveryPort: 47841
+        dataPort: 47842
+        beaconMs: 1000
+        offlineMs: 180000
+        maxPublishBytes: 67108864
+        pluginCache: '~/.dsh/plugin-tools/插件库'
+        installDir: '~/.dsh/plugins'
+        skillRoot: '~/.dsh/skills'

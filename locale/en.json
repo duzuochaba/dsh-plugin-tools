@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Plugin tools",
+    "description": "LAN plugin and skill distribution between DSH nodes: publish your own plugins and skill domains, either publicly or privately to a named list that then updates with each version; plugins install into the profile after confirmation, skills download into a library for you to place; R&D plugins install locally only and are never published formally (experiments use a separate channel); trusted guests install and download without codes.",
+    "detail": "README.md"
+  }
+}
